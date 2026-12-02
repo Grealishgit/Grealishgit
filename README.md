@@ -856,3 +856,5 @@ My self-hosted stack, running at `*.hanta.indevs.in`. Click to open the any serv
 
 ---
 [![](https://visitcount.itsvg.in/api?id=Grealishgit&icon=0&color=0)](https://visitcount.itsvg.in)
+
+[![Grealishgit's 2026 on GitHub](https://gitshine.com/api/wrapped-og?username=Grealishgit&year=2026)](https://gitshine.com/wrapped/Grealishgit)
