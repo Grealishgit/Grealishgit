@@ -1,5 +1,7 @@
 ![github-header-image (1)](https://github.com/user-attachments/assets/1135abb7-13a2-45d9-917b-02147868bc46)
 
+[![Grealishgit's 2026 on GitHub](https://gitshine.com/api/wrapped-og?username=Grealishgit&year=2026)](https://gitshine.com/wrapped/Grealishgit)
+
 ## Bio
 ![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=Hi+there!+I'm+Eugene+;Full-stack+Developer+|+Mobile-App+Developer;Knowledge+in+React+Native+with+Expo+;Building+impactful+softwares+with+JS&left=true&width=500&height=50)
 
@@ -358,6 +360,8 @@ My self-hosted stack, running at `*.hanta.indevs.in`. Click to open the any serv
 
 `Disclaimer: These are personal self-hosted applications for personal use only` <br>
    `Are you in Need of testing, Exploring or Using any of the above services or tools, request credentials through my email, i will be glad to provide.`
+
+ 
   
 ###  
                                                      Grab My Socials Here 👇👇
