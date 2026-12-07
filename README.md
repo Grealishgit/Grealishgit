@@ -791,13 +791,13 @@ My self-hosted stack, running at `*.hanta.indevs.in`. Click to open the any serv
 
 ## GitHub Stats
 
-<p align="left">
+<!-- <p align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=grealishgit&show_icons=true&locale=en&layout=compact&theme=dark" alt="grealishgit" />
-</p>
+</p> -->
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=grealishgit&show_icons=true&locale=en&theme=dark" alt="grealishgit" />
-</p>
+</p> -->
 
 <p align="right">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=grealishgit&theme=dark" alt="grealishgit" />
