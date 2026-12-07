@@ -817,7 +817,7 @@ My self-hosted stack, running at `*.hanta.indevs.in`. Click to open the any serv
 </p> -->
 <!-- To enable: set up https://github.com/Platane/snk via GitHub Actions -->
 
-##  GitHub Trophies
+<!--##  GitHub Trophies--->
 
 ## Tools and Frameworks
 | Domain       | Tools & Frameworks                      |
