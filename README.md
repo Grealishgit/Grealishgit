@@ -362,7 +362,6 @@ My self-hosted stack, running at `*.hanta.indevs.in`. Click to open the any serv
 `Disclaimer: These are personal self-hosted applications for personal use only` <br>
    `Are you in Need of testing, Exploring or Using any of the above services or tools, request credentials through my email, i will be glad to provide.`
 
- 
   
 ###  
                                                      Grab My Socials Here 👇👇
@@ -778,8 +777,9 @@ My self-hosted stack, running at `*.hanta.indevs.in`. Click to open the any serv
 
 </div>
 
+
+- Cloudflare Tunnels + Tailscale for secure remote access
 - ~~Secondary Azure VPS for redundancy/contingency~~
-- Cloudflare Tunnels + Tailscale for secure remote access~~
 - ~~Datadog monitoring across personal infrastructure~~
 
 <!--  <div align="center">
