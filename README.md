@@ -827,7 +827,6 @@ My self-hosted stack, running at `*.hanta.indevs.in`. Click to open the any serv
 | Mobile Dev   | React Native, Expo, NativeWind                      |
 | DevOps       | Git, GitHub, Nginx, Vercel, Netlify, Oracle, AWS, CI/CD Pipeline    |
 
-
 ##  2026 Goals
 
 - [ ] Learn Golang - In progress
