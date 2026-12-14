@@ -306,6 +306,7 @@ My self-hosted stack, running at `*.hanta.indevs.in`. Click to open the any serv
   </tr>
 </table>
 
+
 ## Tools & automation
 
 <table>
@@ -375,6 +376,7 @@ My self-hosted stack, running at `*.hanta.indevs.in`. Click to open the any serv
   <a href="mailto:eugyneehunter@gmail.com" title="Email">
     <img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge"/>
   </a>
+
  
 <!---Add anything here---->
  <div align="center">
@@ -479,6 +481,7 @@ My self-hosted stack, running at `*.hanta.indevs.in`. Click to open the any serv
 
 ###
                                                          Top Featured Projects
+
 
 
 <p align="center">
@@ -675,6 +678,7 @@ My self-hosted stack, running at `*.hanta.indevs.in`. Click to open the any serv
 </table>
 
 </div>
+
 
 ## FCC (Free Claude Code) Models
 
