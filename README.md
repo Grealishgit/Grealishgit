@@ -158,6 +158,8 @@ My self-hosted stack, running at `*.hanta.indevs.in`. Click to open the any serv
 
 ## AI & agents
 
+
+
 <table>
   <tr>
     <td align="center" valign="top" width="25%">
