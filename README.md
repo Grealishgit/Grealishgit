@@ -75,7 +75,6 @@ My self-hosted stack, running at `*.hanta.indevs.in`. Click to open the any serv
 </table>
 
 ## Monitoring
-
 <table>
   <tr>
     <td align="center" valign="top" width="25%">
@@ -196,7 +195,6 @@ My self-hosted stack, running at `*.hanta.indevs.in`. Click to open the any serv
 </table>
 
 ## Infrastructure
-
 <table>
   <tr>
     <td align="center" valign="top" width="25%">
