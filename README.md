@@ -24,7 +24,6 @@
 My self-hosted stack, running at `*.hanta.indevs.in`. Click to open the any service.
 
 ## Security
-
 <table>
   <tr>
     <td align="center" valign="top" width="20%">
@@ -232,7 +231,6 @@ My self-hosted stack, running at `*.hanta.indevs.in`. Click to open the any serv
 </table>
 
 ## Media & files
-
 <table>
   <tr>
     <td align="center" valign="top" width="25%">
