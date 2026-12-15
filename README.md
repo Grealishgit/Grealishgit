@@ -304,7 +304,6 @@ My self-hosted stack, running at `*.hanta.indevs.in`. Click to open the any serv
 
 
 ## Tools & automation
-
 <table>
   <tr>
     <td align="center" valign="top" width="25%">
