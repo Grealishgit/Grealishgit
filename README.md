@@ -674,7 +674,6 @@ My self-hosted stack, running at `*.hanta.indevs.in` | `*.hantardev.tech`. Click
 
 
 ## FCC (Free Claude Code) Models
-
 <div align="center">
 
 <table width="100%">
