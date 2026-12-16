@@ -23,6 +23,7 @@
 
 My self-hosted stack, running at `*.hanta.indevs.in` | `*.hantardev.tech`. Click to open the any service.
 
+
 ## Security
 <table>
   <tr>
@@ -140,7 +141,6 @@ My self-hosted stack, running at `*.hanta.indevs.in` | `*.hantardev.tech`. Click
       </a><br>
       <sub>Network analysis and monitoring</sub>
     </td>
-   
   </tr>
  <tr>
   <td align="center" valign="top" width="25%">
