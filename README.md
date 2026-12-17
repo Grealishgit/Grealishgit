@@ -11,7 +11,7 @@
 
  > I’m currently working on **ERP Systems, Self Hosting, DevOps and Cloud Deployment**  <br>
  
- > Current Focus *DevOps*. *Agentic AI*,*Open Source*, *React*,*React-Native* or *Node.js*<br>
+ > My Current Focus *DevOps*. *Agentic AI*,*Open Source*, *React*,*React-Native* or *Node.js*<br>
  > Checkout some my published sites here:👉 <a href='https://portfolio.hantardev.tech'>Portfolio</a>
    and check some of my Mobile applications builds here:👉 <a href='https://updates.hantardev.tech'>Mini App Store</a>
    
