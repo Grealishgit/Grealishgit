@@ -154,7 +154,6 @@ My self-hosted stack, running at `*.hanta.indevs.in` | `*.hantardev.tech`. Click
  </tr>
 </table>
 
-
 ## AI & agents
 <table>
   <tr>
@@ -301,7 +300,6 @@ My self-hosted stack, running at `*.hanta.indevs.in` | `*.hantardev.tech`. Click
     </td>
   </tr>
 </table>
-
 
 ## Tools & automation
 <table>
