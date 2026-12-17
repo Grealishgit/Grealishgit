@@ -5,6 +5,7 @@
 ## Bio
 ![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=Hi+there!+I'm+Eugene+;Full-stack+Developer+|+Mobile-App+Developer;Knowledge+in+React+Native+with+Expo+;Building+impactful+softwares+with+JS&left=true&width=500&height=50)
 
+
 ##  Overview
 
  > Hello 👋, I'm Eugene, a Web developer | Mobile App Developer with hands-on backend experience. I'm driven by a passion for building software that turns big ideas into practical solutions that actually make a difference. <br>
@@ -15,7 +16,7 @@
  > Checkout some my published sites here:👉 <a href='https://portfolio.hantardev.tech'>Portfolio</a>
    and check some of my Mobile applications builds here:👉 <a href='https://updates.hantardev.tech'>Mini App Store</a>
    
- > Also worth a shot of checking are my self hosted services listed here:
+ > Also worth  shot of checking are my self hosted services listed here:👇
 
 
 ###
