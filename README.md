@@ -350,7 +350,6 @@ My self-hosted stack, running at `*.hanta.indevs.in` | `*.hantardev.tech`. Click
     <td width="25%"></td>
     <td width="25%"></td> 
     </tr>
-    
   </tr>
 </table>
 
