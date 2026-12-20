@@ -24,7 +24,8 @@ A TUI that feels like a GUI.
    - A lightweight, native internet speed test TUI and CLI written in Rust (ratatui, rusqlite, ureq)
    
  > Also worth  shot of checking are my self hosted services listed here:👇
-
+3. homedroid
+   - Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a         web dashboard. No root.
 
 ###
                                           Self-hosted Services (DevOps | Cloud Services)
