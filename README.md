@@ -19,6 +19,8 @@
 ##  2026 Overview (Stats)
 [![Grealishgit's GitHub stats](https://gitshine.com/card/Grealishgit?layout=years)](https://gitshine.com/stats/Grealishgit)
 
+[![Grealishgit's GitHub stats](https://gitshine.com/card/Grealishgit?layout=sky)](https://gitshine.com/stats/Grealishgit)
+
 ###                                   Discovered Tech
 1. ttt
    - The IDE that lives in your terminal.
