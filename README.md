@@ -843,6 +843,7 @@ My self-hosted stack, running at `*.hanta.indevs.in` | `*.hantardev.tech`. Click
 - [ ] Master Frontend Advanced Tweaks
 - [ ] Learn on how to configure AWS, Panels & Digital Ocean
 - [✓] Install a personal home-mini server
+- [✓] Make 100k
 
 ##  2025 Goals
 
