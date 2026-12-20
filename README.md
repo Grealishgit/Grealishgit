@@ -855,7 +855,7 @@ My self-hosted stack, running at `*.hanta.indevs.in` | `*.hantardev.tech`. Click
 
 ## ☕ Support Me
 <p align="center">
-  <a href="https://www.buymeacoffee.com/grealishgit" target="_blank">
+  <a href="https://www.buymeacoffee.com/hanta" target="_blank">
     <img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" />
   </a>
 </p>
