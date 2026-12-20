@@ -15,6 +15,12 @@
  > My Current Focus *DevOps*. *Agentic AI*,*Open Source*, *React*,*React-Native* or *Node.js*<br>
  > Checkout some my published sites here:👉 <a href='https://portfolio.hantardev.tech'>Portfolio</a>
    and check some of my Mobile applications builds here:👉 <a href='https://updates.hantardev.tech'>Mini App Store</a>
+
+###                                   Discovered Tech
+1. ttt
+   - The IDE that lives in your terminal.
+A TUI that feels like a GUI.
+2. 
    
  > Also worth  shot of checking are my self hosted services listed here:👇
 
