@@ -16,6 +16,9 @@
  > Checkout some my published sites here:👉 <a href='https://portfolio.hantardev.tech'>Portfolio</a>
    and check some of my Mobile applications builds here:👉 <a href='https://updates.hantardev.tech'>Mini App Store</a>
 
+##  2026 Overview (Stats)
+[![Grealishgit's GitHub stats](https://gitshine.com/card/Grealishgit?layout=years)](https://gitshine.com/stats/Grealishgit)
+
 ###                                   Discovered Tech
 1. ttt
    - The IDE that lives in your terminal.
