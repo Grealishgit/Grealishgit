@@ -20,7 +20,8 @@
 1. ttt
    - The IDE that lives in your terminal.
 A TUI that feels like a GUI.
-2. 
+2. blip
+   - A lightweight, native internet speed test TUI and CLI written in Rust (ratatui, rusqlite, ureq)
    
  > Also worth  shot of checking are my self hosted services listed here:👇
 
