@@ -5,7 +5,6 @@
 ## Bio
 ![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=Hi+there!+I'm+Eugene+;Full-stack+Developer+|+Mobile-App+Developer;Knowledge+in+React+Native+with+Expo+;Building+impactful+softwares+with+JS&left=true&width=500&height=50)
 
-
 ##  Overview
 
  > Hello 👋, I'm Eugene, a Web developer | Mobile App Developer with hands-on backend experience. I'm driven by a passion for building software that turns big ideas into practical solutions that actually make a difference. <br>
@@ -42,12 +41,12 @@ A TUI that feels like a GUI.
 
 
     > Also worth  shot of checking are my self hosted services listed here:👇
+
     
 ###
                                           Self-hosted Services (DevOps | Cloud Services)
 
 My self-hosted stack, running at `*.hanta.indevs.in` | `*.hantardev.tech`. Click to open the any service.
-
 
 ## Security
 <table>
