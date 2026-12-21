@@ -26,6 +26,8 @@
 
 [![Grealishgit's GitHub stats](https://gitshine.com/card/Grealishgit?theme=transparent&layout=wrapped)](https://gitshine.com/stats/Grealishgit)
 
+[![Grealishgit's GitHub achievements](https://gitshine.com/card/Grealishgit?theme=transparent&layout=achievements)](https://gitshine.com/achievements/Grealishgit)
+
 ###                                   Discovered Tech
 1. ttt
    - The IDE that lives in your terminal.
