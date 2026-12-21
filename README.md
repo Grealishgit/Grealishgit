@@ -28,6 +28,7 @@
 
 [![Grealishgit's GitHub achievements](https://gitshine.com/card/Grealishgit?theme=transparent&layout=achievements)](https://gitshine.com/achievements/Grealishgit)
 
+
 ###                                   Discovered Tech
 1. ttt
    - The IDE that lives in your terminal.
@@ -39,7 +40,9 @@ A TUI that feels like a GUI.
 3. homedroid
    - Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a         web dashboard. No root.
 
-    > Also worth  shot of checking are my self hosted services listed here:👇  
+
+    > Also worth  shot of checking are my self hosted services listed here:👇
+    
 ###
                                           Self-hosted Services (DevOps | Cloud Services)
 
