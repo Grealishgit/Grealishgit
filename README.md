@@ -40,7 +40,8 @@ A TUI that feels like a GUI.
    - Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a         web dashboard. No root.
 4. monitor.io(cronitor)
    - Cronjob monitoring 
-
+5. pm2.io
+   - pm2 services monitoring (https://app.pm2.io)
 
     > Also worth  shot of checking are my self hosted services listed here:👇
 
