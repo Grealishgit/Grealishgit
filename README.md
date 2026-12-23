@@ -43,6 +43,10 @@ A TUI that feels like a GUI.
 5. pm2.io
    - pm2 services monitoring (https://app.pm2.io)
 
+6. Rustyfiles
+   - Windows file manager build in Rust.
+  
+   
     > Also worth  shot of checking are my self hosted services listed here:👇
 
     
