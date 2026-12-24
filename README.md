@@ -46,7 +46,9 @@ A TUI that feels like a GUI.
 
 6. Rustyfiles
    - Windows file manager build in Rust.
-  
+
+7. Windhawk
+   - Windows customization tool
    
     > Also worth  shot of checking are my self hosted services listed here:👇
 
