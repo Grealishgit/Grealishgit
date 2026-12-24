@@ -16,7 +16,7 @@
    and check some of my Mobile applications builds here:👉 <a href='https://updates.hantardev.tech'>Mini App Store</a>
 
 
-##  2026 Overview (Stats)
+##  2026 Overview (Wrapped)
 [![Grealishgit's GitHub stats](https://gitshine.com/card/Grealishgit?layout=years)](https://gitshine.com/stats/Grealishgit)
 
 [![Grealishgit's GitHub stats](https://gitshine.com/card/Grealishgit?layout=sky)](https://gitshine.com/stats/Grealishgit)
