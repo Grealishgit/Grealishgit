@@ -51,6 +51,9 @@ A TUI that feels like a GUI.
   
 8. monicli
    - PM2 monitoring tool
+
+9. Zvec-grep
+   - Search optimization tool for linux
    
     > Also worth  shot of checking are my self hosted services listed here:👇
 
