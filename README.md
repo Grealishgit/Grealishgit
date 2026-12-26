@@ -48,6 +48,9 @@ A TUI that feels like a GUI.
 
 7. Windhawk
    - Windows customization tool
+  
+8. monicli
+   - PM2 monitoring tool
    
     > Also worth  shot of checking are my self hosted services listed here:👇
 
