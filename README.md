@@ -55,7 +55,6 @@ A TUI that feels like a GUI.
    - Search optimization tool for linux
    
     > Also worth  shot of checking are my self hosted services listed here:👇
-
     
 ###
                                           Self-hosted Services (DevOps | Cloud Services)
