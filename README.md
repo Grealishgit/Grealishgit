@@ -28,7 +28,7 @@
 [![Grealishgit's GitHub achievements](https://gitshine.com/card/Grealishgit?theme=transparent&layout=achievements)](https://gitshine.com/achievements/Grealishgit)
 
 
-###                                   Discovered Tech
+###                                   Discovered Tech Tools
 1. ttt
    - The IDE that lives in your terminal.
 A TUI that feels like a GUI.
