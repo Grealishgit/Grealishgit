@@ -389,6 +389,7 @@ My self-hosted stack, running at `*.hanta.indevs.in` | `*.hantardev.tech`. Click
   </tr>
 </table>
 
+
 `Disclaimer: These are personal self-hosted applications for personal use only` <br>
    `Are you in Need of testing, Exploring or Using any of the above services or tools, request credentials through my email, i will be glad to provide.`
 
@@ -473,7 +474,7 @@ My self-hosted stack, running at `*.hanta.indevs.in` | `*.hantardev.tech`. Click
       <td><img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white" /></td>
       <td><img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" /></td>
       <td><img src="https://img.shields.io/badge/render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=white" /></td>
-       <td><img src="https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white" /></td>
+      <td><img src="https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white" /></td>
     </tr>
     <tr>
       <td><img src="https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white" /></td>
