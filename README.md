@@ -425,7 +425,6 @@ My self-hosted stack, running at `*.hanta.indevs.in` | `*.hantardev.tech`. Click
 <img src="https://visitor-badge.laobi.icu/badge?page_id=Grealishgit.Grealishgit&"  />
 </div>
 
-
 ###
 
                                                         My Top Skills 👇
@@ -891,7 +890,6 @@ My self-hosted stack, running at `*.hanta.indevs.in` | `*.hantardev.tech`. Click
     <img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" />
   </a>
 </p>
-
 ---
 [![](https://visitcount.itsvg.in/api?id=Grealishgit&icon=0&color=0)](https://visitcount.itsvg.in)
 
