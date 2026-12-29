@@ -426,6 +426,7 @@ My self-hosted stack, running at `*.hanta.indevs.in` | `*.hantardev.tech`. Click
 <img src="https://visitor-badge.laobi.icu/badge?page_id=Grealishgit.Grealishgit&"  />
 </div>
 
+
 ###
 
                                                         My Top Skills 👇
@@ -440,6 +441,7 @@ My self-hosted stack, running at `*.hanta.indevs.in` | `*.hantardev.tech`. Click
     <img src="https://skillicons.dev/icons?i=express,react,redux,tailwind,ts,vercel,vite" />
   </a>
 </p>
+
 
 ###
                                                        General Tech Stack
@@ -529,9 +531,9 @@ My self-hosted stack, running at `*.hanta.indevs.in` | `*.hantardev.tech`. Click
 > Independent agents and tools I run day to day.
 
 ## Agents
-
 <div align="center">
 
+ 
 <table width="100%">
   <tr>
     <td colspan="4">
