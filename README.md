@@ -61,6 +61,7 @@ A TUI that feels like a GUI.
 
 My self-hosted stack, running at `*.hanta.indevs.in` | `*.hantardev.tech`. Click to open the any service.
 
+
 ## Security
 <table>
   <tr>
