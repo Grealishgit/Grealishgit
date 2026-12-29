@@ -2,7 +2,8 @@
 
 [![Grealishgit's 2026 on GitHub](https://gitshine.com/api/wrapped-og?username=Grealishgit&year=2026)](https://gitshine.com/wrapped/Grealishgit)
 
-## Bio
+## Biography
+
 ![Typing SVG](https://readme-typing-svg.herokuapp.com/?lines=Hi+there!+I'm+Eugene+;Full-stack+Developer+|+Mobile-App+Developer;Knowledge+in+React+Native+with+Expo+;Building+impactful+softwares+with+JS&left=true&width=500&height=50)
 
 ##  Overview
