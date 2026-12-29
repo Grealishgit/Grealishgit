@@ -60,7 +60,7 @@ A TUI that feels like a GUI.
 ###
                                           Self-hosted Services (DevOps | Cloud Services)
 
-My self-hosted stack, running at `*.hanta.indevs.in` | `*.hantardev.tech`. Click to open the any service.
+My self-hosted stack, running at `*.hanta.indevs.in` | `*.hantardev.tech`. Click to open the any service, if unavailable feel free to contact me.
 
 
 ## Security
