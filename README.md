@@ -62,6 +62,8 @@ A TUI that feels like a GUI.
 11. SmartForms
     - Responses from forms 👉 https://www.smartforms.dev
 
+12. Crest
+    - Enhanced Dynamic Island for windows
 
 
     > Also worth  shot of checking are my self hosted services listed here:👇
