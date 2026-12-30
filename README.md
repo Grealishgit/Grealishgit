@@ -17,7 +17,6 @@
    and check some of my Mobile applications builds here:👉 <a href='https://updates.hantardev.tech'>Mini App Store</a>
 
 
-
 ##  2026 Overview (Wrapped)
 [![Grealishgit's GitHub stats](https://gitshine.com/card/Grealishgit?layout=years)](https://gitshine.com/stats/Grealishgit)
 
@@ -65,6 +64,8 @@ A TUI that feels like a GUI.
 12. Crest
     - Enhanced Dynamic Island for windows
 
+13. FxSound
+    - Equalizer for windows
 
     > Also worth  shot of checking are my self hosted services listed here:👇
     
