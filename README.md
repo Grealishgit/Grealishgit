@@ -54,6 +54,9 @@ A TUI that feels like a GUI.
 
 9. zvec-grep
    - Search optimization tool for linux
+     
+10. lux-tty
+    - SSH terminal and session manager with SFTP, RDP, VNC and X11 built in.
    
     > Also worth  shot of checking are my self hosted services listed here:👇
     
