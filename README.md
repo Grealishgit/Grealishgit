@@ -57,7 +57,11 @@ A TUI that feels like a GUI.
      
 10. lux-tty
     - SSH terminal and session manager with SFTP, RDP, VNC and X11 built in.
-   
+
+11. SmartForms
+    - Responses from forms 👉 https://www.smartforms.dev
+
+
     > Also worth  shot of checking are my self hosted services listed here:👇
     
 ###
