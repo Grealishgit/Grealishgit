@@ -67,6 +67,8 @@ A TUI that feels like a GUI.
 13. FxSound
     - Equalizer for windows
 
+14. witr
+    - Trace any process, port, container, or file back to what started it - CLI + TUI.
     > Also worth  shot of checking are my self hosted services listed here:👇
     
 ###
