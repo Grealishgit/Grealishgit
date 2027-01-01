@@ -888,14 +888,14 @@ My self-hosted stack, running at `*.hanta.indevs.in` | `*.hantardev.tech`. Click
 - [ ] Build A Working HomeLab
 - [ ] Build Home Station
 - [ ] Master Frontend Advanced Tweaks
+- [ ] Learn Golang - In progress
+- [ ] Master Frontend Advanced Tweaks
+- [ ] Learn on how to configure AWS, Panels & Digital Ocean
 
 
 ##  2026 Goals
 
-- [ ] Learn Golang - In progress
 - [✓] Build CribFinder
-- [ ] Master Frontend Advanced Tweaks
-- [ ] Learn on how to configure AWS, Panels & Digital Ocean
 - [✓] Install a personal home-mini server
 - [✓] Make 100k
 
