@@ -20,9 +20,9 @@
 ##  2026 Overview (Wrapped)
 [![Grealishgit's GitHub stats](https://gitshine.com/card/Grealishgit?layout=years)](https://gitshine.com/stats/Grealishgit)
 
-[![Grealishgit's GitHub stats](https://gitshine.com/card/Grealishgit?layout=sky)](https://gitshine.com/stats/Grealishgit)
+<!-- [![Grealishgit's GitHub stats](https://gitshine.com/card/Grealishgit?layout=sky)](https://gitshine.com/stats/Grealishgit) -->
 
-[![Grealishgit's contribution snake](https://gitshine.com/card/Grealishgit?layout=snake)](https://gitshine.com/stats/Grealishgit)
+<!-- [![Grealishgit's contribution snake](https://gitshine.com/card/Grealishgit?layout=snake)](https://gitshine.com/stats/Grealishgit) -->
 
 [![Grealishgit's GitHub stats](https://gitshine.com/card/Grealishgit?theme=transparent&layout=wrapped)](https://gitshine.com/stats/Grealishgit)
 
