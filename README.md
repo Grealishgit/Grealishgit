@@ -69,6 +69,11 @@ A TUI that feels like a GUI.
 
 14. witr
     - Trace any process, port, container, or file back to what started it - CLI + TUI.
+   
+15. systemctl-tui
+    - A fast, simple TUI for interacting with systemd units and their logs.
+   
+      
     > Also worth  shot of checking are my self hosted services listed here:👇
     
 ###
