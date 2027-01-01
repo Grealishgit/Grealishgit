@@ -878,6 +878,13 @@ My self-hosted stack, running at `*.hanta.indevs.in` | `*.hantardev.tech`. Click
 | Mobile Dev   | React Native, Expo, NativeWind                      |
 | DevOps       | Git, GitHub, Nginx, Vercel, Netlify, Oracle, AWS, CI/CD Pipeline    |
 
+##  2027 Goals
+
+- [ ] Build A Working HomeLab
+- [ ] Build Home Station
+- [ ] Master Frontend Advanced Tweaks
+
+
 ##  2026 Goals
 
 - [ ] Learn Golang - In progress
